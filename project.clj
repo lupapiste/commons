@@ -1,4 +1,4 @@
-(defproject lupapiste/commons "5.4.2"
+(defproject lupapiste/commons "5.4.3"
   :description "Common domain code and resources for lupapiste applications"
   :url "https://www.lupapiste.fi"
   :license {:name         "Eclipse Public License"
